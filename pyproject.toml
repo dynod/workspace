@@ -33,6 +33,7 @@ Issues = "https://github.com/dynod/workspace/issues?q=is%3Aopen+is%3Aissue"
 
 [dependency-groups]
 dev = [
+    "nmk-badges",
     "nmk-base",
     "nmk-github",
     "nmk-python",

@@ -6,6 +6,10 @@ refs:
   - shared/shared.yml
 
 config:
+  # Forced dependencies to trigger editable build
+  venvPkgDeps:
+    - nmk-badges
+
   # Just build on minimum python version in CI
   githubPythonVersions:
     - "3.11"
