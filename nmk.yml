@@ -23,7 +23,7 @@ config:
 
   # Disable dirty check at workspace level (and for sub-projects)
   gitEnableDirtyCheck: false
-  workspaceBuildExtraArgs: --config gitEnableDirtyCheck=${gitEnableDirtyCheck}
+  workspaceBuildExtraArgs: --config gitEnableDirtyCheck=${gitEnableDirtyCheck} --skip build.doc
 
   # Exclude subprojects to be built in CI
   workspaceSubProjectsToExclude:
