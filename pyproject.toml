@@ -35,6 +35,7 @@ Issues = "https://github.com/dynod/workspace/issues?q=is%3Aopen+is%3Aissue"
 dev = [
     "nmk-badges",
     "nmk-base",
+    "nmk-doc",
     "nmk-github",
     "nmk-python",
     "nmk-vscode",

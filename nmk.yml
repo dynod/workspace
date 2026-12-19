@@ -9,6 +9,7 @@ config:
   # Forced dependencies to trigger editable build
   venvPkgDeps:
     - nmk-badges
+    - nmk-doc
 
   # Just build on minimum python version in CI
   githubPythonVersions:
