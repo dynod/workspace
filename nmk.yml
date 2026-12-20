@@ -30,6 +30,7 @@ config:
   workspaceSubProjectsToExclude:
     - api/*
     - tools/buildenv
+    - tools/nmk
     - tools/grpc-helper
 
   # Skip setup and build stages in CI (since they will be triggered as dependency of build/test stages)
@@ -50,3 +51,4 @@ config:
   githubBuildOutput:
     - "**/.nmk/nmk.log*"
     - "**/out"
+    - "!**/.venv"

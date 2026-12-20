@@ -54,6 +54,7 @@ jobs:
                     out
                     **/.nmk/nmk.log*
                     **/out
+                    !**/.venv
             - name: Build Failed!
               if: steps.build_n_tests.outcome == 'failure'
               uses: actions/github-script@v8.0.0
