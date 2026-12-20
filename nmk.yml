@@ -10,6 +10,7 @@ config:
   venvPkgDeps:
     - nmk-badges
     - nmk-doc
+    - nmk-proto
 
   # Just build on minimum python version in CI
   githubPythonVersions:
@@ -44,3 +45,8 @@ config:
   vscodeSettingsItems:
     git.detectSubmodules: false
     git.ignoreSubmodules: true
+
+  # Extra log files
+  githubBuildOutput:
+    - "**/.nmk/nmk.log*"
+    - "**/out"

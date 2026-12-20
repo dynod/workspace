@@ -37,6 +37,7 @@ dev = [
     "nmk-base",
     "nmk-doc",
     "nmk-github",
+    "nmk-proto",
     "nmk-python",
     "nmk-vscode",
     "nmk-workspace",
