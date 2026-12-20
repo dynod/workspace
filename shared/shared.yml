@@ -16,9 +16,9 @@ config:
       - pypi
       - buildenv
     cSpell.allowCompoundWords: true
-    cSpell.enableFiletypes:
-      - yaml
-      - python
+    cSpell.enabledFileTypes:
+      yaml: true
+      python: true
 
   # Shared project author
   projectAuthor: "The dynod project"

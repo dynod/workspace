@@ -62,10 +62,10 @@
     ],
     "python.testing.pytestEnabled": false,
     "cSpell.allowCompoundWords": true,
-    "cSpell.enableFiletypes": [
-        "yaml",
-        "python"
-    ],
+    "cSpell.enabledFileTypes": {
+        "yaml": true,
+        "python": true
+    },
     "git.detectSubmodules": false,
     "git.ignoreSubmodules": true
 }
