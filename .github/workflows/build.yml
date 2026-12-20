@@ -15,7 +15,7 @@ jobs:
                     - ubuntu-latest
                     - windows-latest
                 version:
-                    - "3.10"
+                    - "3.11"
         runs-on: ${{ matrix.os }}
         steps:
             # Checkout and fetch tags
@@ -42,15 +42,19 @@ jobs:
             - name: Build and tests
               id: build_n_tests
               shell: bash
-              run: ./buildenv.sh run nmk build tests
+              run: uv run nmk workspace.sync workspace.tests
               continue-on-error: true
             - name: Archive build output
               uses: actions/upload-artifact@v6.0.0
               with:
-                  name: Output-${{ matrix.os }}-${{ matrix.version }}
+                  name: workspace-output-${{ matrix.os }}-${{ matrix.version }}
+                  include-hidden-files: true
                   path: |
                     .nmk/nmk.log*
-                    out/
+                    out
+                    **/.nmk/nmk.log*
+                    **/out
+                    !**/.venv
             - name: Build Failed!
               if: steps.build_n_tests.outcome == 'failure'
               uses: actions/github-script@v8.0.0

@@ -1,48 +1,54 @@
 refs:
   - pip://nmk-vscode!plugin.yml
   - pip://nmk-github!plugin.yml
+  - pip://nmk-python!plugin.yml
   - pip://nmk-workspace!plugin.yml
   - shared/shared.yml
 
 config:
-  gitIgnoredFiles:
-    - .vscode/
+  # Forced dependencies to trigger editable build
+  venvPkgDeps:
+    - nmk-badges
+    - nmk-doc
+    - nmk-proto
 
   # Just build on minimum python version in CI
   githubPythonVersions:
-    - "3.10"
+    - "3.11"
 
   # Don't package anything in CI
   githubPackageCommand: ""
 
   # Explicitely run build then tests in CI
-  githubCommand: ./buildenv.sh run nmk build tests
+  githubCommand: uv run nmk workspace.sync workspace.tests
 
   # Disable dirty check at workspace level (and for sub-projects)
   gitEnableDirtyCheck: false
-  workspaceBuildExtraArgs: --config gitEnableDirtyCheck=${gitEnableDirtyCheck}
+  workspaceBuildExtraArgs: --config gitEnableDirtyCheck=${gitEnableDirtyCheck} --skip build.doc
 
   # Exclude subprojects to be built in CI
   workspaceSubProjectsToExclude:
     - api/*
     - tools/buildenv
+    - tools/nmk
     - tools/grpc-helper
 
   # Skip setup and build stages in CI (since they will be triggered as dependency of build/test stages)
   workspaceBuildEnabled:
     setup: false
+    build: false
 
   # Don't ignore failures for tests
   workspaceBuildIgnoreFailures:
     tests: false
 
-  # Toggle workspace sync in CI (to avoid unnecessary syncs on local setup)
-  workspaceSyncEnabled: ${isCIBuild}
+  # Extra settings for day-to-day work on workspace: don't check submodules
+  vscodeSettingsItems:
+    git.detectSubmodules: false
+    git.ignoreSubmodules: true
 
-tasks:
-  # Fake task to force workspace sync as part of setup
-  force.sync:
-    silent: true
-    deps:
-      - workspace.sync
-    appendToDeps: workspace.setup
+  # Extra log files
+  githubBuildOutput:
+    - "**/.nmk/nmk.log*"
+    - "**/out"
+    - "!**/.venv"
