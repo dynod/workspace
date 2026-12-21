@@ -73,9 +73,6 @@ workspace = true
 [tool.uv.sources.nmk-python]
 workspace = true
 
-[tool.uv.sources.mymodule]
-workspace = true
-
 [tool.uv.sources.nmk-rust]
 workspace = true
 
@@ -98,7 +95,6 @@ members = [
     "tools/nmk-github",
     "tools/nmk-proto",
     "tools/nmk-python",
-    "tools/nmk-python-sample",
     "tools/nmk-rust",
     "tools/nmk-vscode",
     "tools/nmk-workspace",
