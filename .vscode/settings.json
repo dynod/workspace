@@ -22,7 +22,6 @@
         "pypi",
         "buildenv"
     ],
-    "task.allowAutomaticTasks": "on",
     "terminal.integrated.defaultProfile.windows": "Git Bash",
     "terminal.integrated.profiles.linux": {
         "bash": {
