@@ -58,3 +58,7 @@
 	path = tools/nmk-workspace
 	url = git@github.com:dynod/nmk-workspace.git
 	branch = main
+[submodule "tools/shelpr"]
+	path = tools/shelpr
+	url = git@github.com:dynod/shelpr.git
+	branch = main

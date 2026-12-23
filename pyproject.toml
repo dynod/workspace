@@ -85,6 +85,9 @@ workspace = true
 [tool.uv.sources.pytest-multilog]
 workspace = true
 
+[tool.uv.sources.shelpr]
+workspace = true
+
 [tool.uv.workspace]
 members = [
     "tools/buildenv",
@@ -99,4 +102,5 @@ members = [
     "tools/nmk-vscode",
     "tools/nmk-workspace",
     "tools/pytest-multilog",
+    "tools/shelpr",
 ]

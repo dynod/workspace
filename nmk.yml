@@ -14,7 +14,7 @@ config:
 
   # Just build on minimum python version in CI
   githubPythonVersions:
-    - "3.11"
+    - ${pythonMinVersion}
 
   # Don't package anything in CI
   githubPackageCommand: ""
