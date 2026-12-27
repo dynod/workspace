@@ -30,3 +30,7 @@ config:
     - nmk
     - nmk-*
     - pytest-multilog
+
+  # License stuff
+  projectLicenseTemplate: ${BASEDIR}/LICENSE
+  projectLicense: MIT

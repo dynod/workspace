@@ -24,7 +24,7 @@ file = "README.md"
 content-type = "text/markdown"
 
 [project.license]
-text = "Mozilla Public License Version 2.0"
+text = "MIT"
 
 [project.urls]
 Homepage = "https://github.com/dynod/workspace"

@@ -1,5 +1,5 @@
 [project]
-license = { text = "{{ githubLicense }}" }
+license = { text = "{{ projectLicense }}" }
 
 [project.urls]
 Homepage = "https://github.com/dynod/{{ pythonPackage }}"
