@@ -1,8 +1,4 @@
 config:
-  # Extra metadata for python package
-  pythonProjectFileFragments:
-    - ${BASEDIR}/metadata.toml
-
   # Recommended VS Code extensions
   vscodeExtensionsNames:
     - eamodio.gitlens
@@ -34,3 +30,4 @@ config:
   # License stuff
   projectLicenseTemplate: ${BASEDIR}/LICENSE
   projectLicense: MIT
+  projectLicenseFile: ${PROJECTDIR}/LICENSE
