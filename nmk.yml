@@ -6,6 +6,10 @@ refs:
   - shared/shared.yml
 
 config:
+  # Project data
+  projectDescription: Dynod project workspace
+  projectIssuesTracker: ""
+
   # Forced dependencies to trigger editable build
   venvPkgDeps:
     - nmk-badges
